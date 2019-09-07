@@ -1,6 +1,6 @@
 工具箱里主要包括以下包
 
-[com.ToolBox](https://github.com/SorryMyLife/MyToolBox/tree/master/src/com/ToolBox)
+[com.ToolBox](https://github.com/SorryMyLife/MyToolBox/wiki/com.ToolBox)
 
 [com.ToolBox.net](https://github.com/SorryMyLife/MyToolBox/tree/master/src/com/ToolBox/net)
 
