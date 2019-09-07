@@ -1,0 +1,1 @@
+[HRequest](https://github.com/SorryMyLife/MyToolBox/blob/master/src/com/ToolBox/net/HRequest.java)类是
