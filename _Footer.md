@@ -1,2 +1,0 @@
-[Crawler类](https://github.com/SorryMyLife/MyToolBox/blob/master/src/com/ToolBox/Crawler.java)
-Crawler类继承于[CrawlerUtils](https://github.com/SorryMyLife/MyToolBox/blob/master/src/com/ToolBox/net/CrawlerUtils.java)，主要实现爬虫基础操作类型
