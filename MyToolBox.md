@@ -2,8 +2,8 @@
 
 [com.ToolBox](https://github.com/SorryMyLife/MyToolBox/wiki/com.ToolBox)
 
-[com.ToolBox.net](https://github.com/SorryMyLife/MyToolBox/tree/master/src/com/ToolBox/net)
+[com.ToolBox.net](https://github.com/SorryMyLife/MyToolBox/wiki/com.ToolBox.net)
 
-[com.ToolBox.util](https://github.com/SorryMyLife/MyToolBox/tree/master/src/com/ToolBox/util)
+[com.ToolBox.util](https://github.com/SorryMyLife/MyToolBox/wiki/com.ToolBox.util)
 
-[com.ToolBox.video](https://github.com/SorryMyLife/MyToolBox/tree/master/src/com/ToolBox/video)
+[com.ToolBox.video](https://github.com/SorryMyLife/MyToolBox/wiki/com.ToolBox.video)
